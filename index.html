@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pocket Monster Trumps</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Pocket Monster Trumps</h1>
+    <div id="game-container">
+        <div id="player-area">
+            <h2>Player</h2>
+            <div id="player-card" class="card"></div>
+        </div>
+        <div id="computer-area">
+            <h2>Computer</h2>
+            <div id="computer-card" class="card"></div>
+        </div>
+    </div>
+    <div id="message-area"></div>
+    <div id="controls">
+        <button id="view-cards-btn">View My Cards</button>
+    </div>
+    <div id="card-viewer" style="display: none;">
+        <h2>My Cards</h2>
+        <div id="card-viewer-content"></div>
+        <button id="close-viewer-btn">Close</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
